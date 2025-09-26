@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\VideoController;
 use Illuminate\Support\Facades\Route;
+use App\Models\Video;
 
 /*
 |--------------------------------------------------------------------------
@@ -14,6 +15,9 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+Route::get('/factory', function(){
+    Video::factory()->create();
+});
 
 Route::get('/', [VideoController::class , 'index']);
 
