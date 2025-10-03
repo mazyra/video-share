@@ -15,9 +15,12 @@ use App\Models\Video;
 |
 */
 
+Route::get('/', function(){
+    return view('index');
+});
+
 Route::get('/factory', function(){
     Video::factory()->create();
 });
 
-Route::get('/', [VideoController::class , 'index']);
 
